@@ -1,0 +1,5 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target" : { "namespace": "android_app", "package_name": "com.hipp.hondapower",
+               "sha256_cert_fingerprints": ["F3:FC:A1:6E:42:CD:8F:12:C4:5B:EE:BE:6A:2B:9A:BE:8F:3C:E9:D3:9E:73:3D:A7:A8:7A:B4:4A:F5:18:1B:BF"] }
+}]

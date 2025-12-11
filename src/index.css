@@ -1,0 +1,188 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 0 0% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+
+    --primary: 4 77% 52%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 0 0% 20%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 220 14% 96%;
+    --accent-foreground: 0 0% 20%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 90%;
+    --input: 220 13% 90%;
+    --ring: 4 77% 52%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 20%;
+    --sidebar-primary: 4 77% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 96%;
+    --sidebar-accent-foreground: 0 0% 20%;
+    --sidebar-border: 0 0% 90%;
+    --sidebar-ring: 4 77% 52%;
+  }
+
+  .dark {
+    --background: 0 0% 12%;
+    --foreground: 0 0% 90%;
+
+    --card: 0 0% 16%;
+    --card-foreground: 0 0% 90%;
+
+    --popover: 0 0% 16%;
+    --popover-foreground: 0 0% 90%;
+
+    --primary: 4 77% 52%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 24%;
+    --secondary-foreground: 0 0% 90%;
+
+    --muted: 0 0% 24%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 0 0% 24%;
+    --accent-foreground: 0 0% 90%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 90%;
+
+    --border: 0 0% 24%;
+    --input: 0 0% 24%;
+    --ring: 4 77% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-admin-background text-admin-text;
+  }
+}
+
+.text-editor-invalid {
+  border: 1px solid #ef4444 !important;
+}
+
+.ql-editor {
+  height: 200px !important;
+}
+
+.admin-layout {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  min-height: 100vh;
+}
+
+.admin-content {
+  overflow-y: auto;
+  background-color: #f6f6f6;
+}
+
+.data-table-container {
+  background-color: white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.status-badge {
+  border-radius: 9999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.status-activated {
+  background-color: #a5d6a7;
+  color: #2e7d32;
+}
+
+.status-deactivated {
+  background-color: #ef9a9a;
+  color: #c62828;
+}
+
+@media (max-width: 768px) {
+  .admin-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.side-nav-list svg path {
+  fill: #596d7c;
+}
+
+.side-nav-list .active-svg path {
+  fill: #fff;
+}
+
+thead tr:first-child th:first-child {
+  border-top-left-radius: 0.5rem;
+  border-bottom-left-radius: 0.5rem;
+}
+
+thead tr:first-child th:last-child {
+  border-top-right-radius: 0.5rem;
+  border-bottom-left-radius: 0.5rem;
+}
+.rendered-html ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+}
+.rendered-html ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+}
+
+.customOverlay {
+  position: absolute; /* instead of fixed */
+  inset: auto;
+  background-color: transparent;
+}
+
+@media (max-width: 1440px) {
+  .calendar-info-wrap .row-space-col{
+    gap: 0 !important;
+    padding:1px!important;
+    margin-top:0!important;
+  }
+  .calendar-info-wrap .row-space-col td{
+    width:34px!important;
+    height:32px!important;
+  }
+  .calendar-info-wrap .row-space-col td button{
+    width:34px!important;
+    height:32px!important;
+  }
+}
+@media (max-width: 1360px) {
+  .calendar-info-wrap .row-space-col{
+    padding:0!important;
+  }
+}
